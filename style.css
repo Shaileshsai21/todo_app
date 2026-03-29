@@ -1,0 +1,155 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Background */
+body {
+  background: #f1f5f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Main Card */
+.container {
+  background: #ffffff;
+  width: 380px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Title */
+h1 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* Input + Button Row */
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+/* Input */
+input {
+  flex: 1;
+  height: 42px; /* match button */
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #2563eb;
+}
+
+/* 🔥 IMPROVED ADD BUTTON */
+.add-btn {
+  height: 42px;
+  padding: 0 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  color: white;
+
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  box-shadow: 0 4px 10px rgba(79, 70, 229, 0.25);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: all 0.25s ease;
+}
+
+/* Hover */
+.add-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(79, 70, 229, 0.35);
+}
+
+/* Click */
+.add-btn:active {
+  transform: scale(0.96);
+}
+
+/* Filters */
+.filters {
+  margin: 15px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.filters button {
+  flex: 1;
+  margin: 0 3px;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  background: #e5e7eb;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.filters button:hover {
+  background: #2563eb;
+  color: white;
+}
+
+/* Task Item */
+li {
+  list-style: none;
+  background: #f9fafb;
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.2s;
+}
+
+li:hover {
+  background: #f3f4f6;
+}
+
+/* Task Text */
+span {
+  flex: 1;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Buttons inside task */
+.actions button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  margin-left: 8px;
+  font-size: 14px;
+}
+
+/* Colors */
+.edit-btn {
+  color: #10b981;
+}
+
+.delete-btn {
+  color: #ef4444;
+}
+
+/* Completed task */
+.completed {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
